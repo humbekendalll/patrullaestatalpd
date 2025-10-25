@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PATRULLA ESTATAL PD — Suscripciones VIP</title>
+  <style>
+    :root{
+      --blue:#0b5bd7;
+      --red:#ff2e2e;
+      --text:#eaf1ff;
+      --muted:#b9c6d8;
+      --card:rgba(10,16,30,.82);
+      --glow:0 0 30px rgba(11,91,215,.55);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Inter',system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:#0f1724;
+      overflow-x:hidden;
+      min-height:100vh;
+    }
+
+    /* FONDO ANIMADO */
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:
+        radial-gradient(40vmax 30vmax at -10% -10%, rgba(255,46,46,.2), transparent 60%),
+        radial-gradient(40vmax 30vmax at 110% 110%, rgba(11,91,215,.25), transparent 60%);
+      animation: moveLights 8s ease-in-out infinite alternate;
+      z-index:-1;
+    }
+    @keyframes moveLights{
+      0%{filter:blur(0px);opacity:.8}
+      50%{filter:blur(4px);opacity:1}
+      100%{filter:blur(0px);opacity:.8}
+    }
+
+    header{text-align:center;padding:40px 10px 20px}
+    header img{width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 8px 30px rgba(0,0,0,.6))}
+    h1{font-size:clamp(22px,4vw,40px);letter-spacing:.5px;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+    .lead{margin:10px 0;color:var(--muted)}
+
+    .about-hero{
+      max-width:950px;margin:40px auto;background:rgba(10,16,30,0.7);
+      border:1px solid rgba(255,255,255,0.06);border-radius:16px;box-shadow:0 8px 40px rgba(0,0,0,0.45);
+      display:flex;flex-wrap:wrap;overflow:hidden;align-items:center;
+    }
+    .about-hero img{flex:1 1 350px;width:100%;object-fit:cover;filter:brightness(0.85)}
+    .about-text{flex:1 1 400px;padding:24px 32px}
+    .about-text h2{margin-bottom:12px;font-size:28px}
+    .about-text p{color:#cbd5e1;line-height:1.6;margin:8px 0;font-size:15px}
+
+    .wrap{max-width:1100px;margin:0 auto;padding:12px 18px 60px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+    .card{
+      background:linear-gradient(180deg,var(--card),rgba(10,16,30,.65));
+      border:1px solid rgba(255,255,255,.06);
+      border-radius:14px;padding:22px;
+      box-shadow:0 8px 40px rgba(0,0,0,.45);
+      backdrop-filter:saturate(1.1) blur(6px);
+      transition:transform .15s ease, box-shadow .15s ease;
+    }
+    .card:hover{transform:translateY(-3px);box-shadow:0 18px 60px rgba(0,0,0,.55)}
+    .pack{text-align:center}
+    .pack h3{margin:6px 0 4px;font-size:22px}
+    .tag{font-size:13px;color:#cbd5e1;margin-bottom:8px}
+    .price{font-weight:800;font-size:24px;margin:6px 0 10px;text-shadow:var(--glow)}
+    .benefit{color:#cfe0ff;font-size:15px;margin:0 0 14px}
+    footer{padding:16px;text-align:center;color:#cbd5e1;font-size:13px;border-top:1px solid rgba(255,255,255,0.08)}
+
+    /* CASHAPP BUTTON */
+    .cashapp-box{
+      text-align:center;
+      margin-top:14px;
+    }
+    .cashapp-select{
+      padding:8px 12px;
+      border-radius:6px;
+      background:#0b5bd7;
+      color:#fff;
+      border:none;
+      font-size:15px;
+      cursor:pointer;
+      transition:background .3s;
+    }
+    .cashapp-select:hover{background:#0949b2;}
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="Patrulla Estatal PD" />
+    <h1 class="shine">PATRULLA ESTATAL PD</h1>
+    <p class="lead">Comunidad de rol de emergencias en FiveM — policía, bomberos, paramédicos y rescate.</p>
+  </header>
+
+  <section class="about-hero">
+    <img src="banner-patrulla.png" alt="Unidades de emergencia de Patrulla Estatal PD" />
+    <div class="about-text">
+      <h2>¿Quiénes somos?</h2>
+      <p><strong>Patrulla Estatal PD</strong> es una comunidad dedicada al <b>rol de emergencias realista</b> dentro del mundo de FiveM. Simulamos la coordinación entre cuerpos policiales, bomberos, paramédicos y unidades de rescate en escenarios dinámicos y llenos de acción.</p>
+      <p>Nuestro objetivo es ofrecer una experiencia inmersiva, organizada y profesional, donde cada miembro puede crecer y disfrutar del trabajo en equipo mientras apoya el desarrollo del servidor.</p>
+      <p>Al suscribirte, contribuyes directamente al mantenimiento del servidor, y obtienes acceso a <b>vehículos VIP, recursos exclusivos</b> y beneficios únicos dentro de la comunidad.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="grid">
+
+      <!-- PACK DIAMANTE -->
+      <section class="card pack">
+        <h3>💎 Pack DIAMANTE</h3>
+        <div class="tag">Nivel 4</div>
+        <div class="price">$23.50 / mes</div>
+        <p class="benefit">20 vehículos VIP + acceso prioritario</p>
+
+        <div id="paypal-button-container-P-3GV38421S0562044GND57SKY"></div>
+        <script src="https://www.paypal.com/sdk/js?client-id=AUC3xkT4d-_6KfVXKdFwOKzm5kR1pVP0ANTNcz3QFm9nZFX0-uun3wAoA76mUvjM9KGMoMOmrxZdNPJ2&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
+        <script>
+          paypal.Buttons({
+              style: { shape:'pill', color:'gold', layout:'vertical', label:'subscribe' },
+              createSubscription: function(data, actions) {
+                return actions.subscription.create({ plan_id: 'P-3GV38421S0562044GND57SKY' });
+              },
+              onApprove: function(data, actions) {
+                alert("✅ ¡Gracias! Tu suscripción DIAMANTE está activa.\nID: " + data.subscriptionID);
+              }
+          }).render('#paypal-button-container-P-3GV38421S0562044GND57SKY');
+        </script>
+      </section>
+
+      <!-- PACK ÉLITE -->
+      <section class="card pack">
+        <h3>👑 Pack ÉLITE</h3>
+        <div class="tag">Nivel 5</div>
+        <div class="price">$46.19 / mes</div>
+        <p class="benefit">30 vehículos VIP + beneficios exclusivos</p>
+
+        <div id="paypal-button-container-P-51122322W98747143ND6GSVY"></div>
+        <script>
+          paypal.Buttons({
+              style: { shape:'pill', color:'gold', layout:'vertical', label:'subscribe' },
+              createSubscription: function(data, actions) {
+                return actions.subscription.create({ plan_id: 'P-51122322W98747143ND6GSVY' });
+              },
+              onApprove: function(data, actions) {
+                alert("✅ ¡Gracias! Tu suscripción ÉLITE está activa.\nID: " + data.subscriptionID);
+              }
+          }).render('#paypal-button-container-P-51122322W98747143ND6GSVY');
+        </script>
+
+        <div class="cashapp-box">
+          <label for="cashapp" style="display:block;margin-bottom:8px;color:#cbd5e1;">💚 O paga con Cash App:</label>
+          <select class="cashapp-select" id="cashapp" onchange="if(this.value) window.open(this.value, '_blank')">
+            <option value="">Selecciona tu plan</option>
+            <option value="https://cash.app/$HumbertoUrquiola/23.50">💎 Pack DIAMANTE — $23.50</option>
+            <option value="https://cash.app/$HumbertoUrquiola/46.19">👑 Pack ÉLITE — $46.19</option>
+          </select>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Patrulla Estatal PD — Comunidad de rol de emergencias.
+  </footer>
+</body>
+</html>
